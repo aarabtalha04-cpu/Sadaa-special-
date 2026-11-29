@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A Little Promise For Sadaa ❤️</title>
+
+<title>A Little World for Sadaa ♡</title>
 
 <style>
 * {
@@ -13,88 +14,196 @@
 }
 
 body {
-    font-family: Georgia, serif;
-    background: linear-gradient(135deg,#ffe1ec,#fff0f5,#f8d9e8);
-    color: #713b50;
+    font-family: 'Georgia', serif;
+    background: #fff5f7;
+    color: #70434f;
     text-align: center;
     overflow-x: hidden;
 }
 
-.container {
-    max-width: 600px;
-    margin: auto;
-    padding: 35px 20px;
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #fff0f4, #ffe0eb, #fff8f2);
 }
 
-.heart {
-    font-size: 55px;
-    animation: beat 1s infinite;
-}
-
-@keyframes beat {
-    50% { transform: scale(1.2); }
+.small {
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #b77b91;
+    margin-bottom: 20px;
 }
 
 h1 {
-    font-size: 34px;
-    margin: 20px 0;
-    color: #bd547a;
+    font-size: clamp(38px, 8vw, 65px);
+    color: #b65378;
+    margin-bottom: 18px;
 }
 
-h2 {
-    margin-bottom: 15px;
-    color: #bd547a;
-}
-
-p {
-    line-height: 1.8;
+.subtitle {
     font-size: 17px;
-}
-
-.card {
-    background: rgba(255,255,255,.75);
-    padding: 25px;
-    border-radius: 22px;
-    margin: 25px 0;
-    box-shadow: 0 5px 20px #d88da755;
+    line-height: 1.8;
+    max-width: 500px;
+    margin-bottom: 30px;
 }
 
 button {
-    background: #d66b91;
-    color: white;
     border: none;
-    padding: 13px 24px;
+    background: #c96b8e;
+    color: white;
+    padding: 15px 28px;
     border-radius: 30px;
     font-size: 16px;
-    margin: 12px;
     cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px #d99bb533;
 }
 
 button:hover {
-    background: #b94d76;
+    transform: translateY(-3px);
+    background: #b65378;
+}
+
+.heart {
+    font-size: 45px;
+    margin-bottom: 20px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+section {
+    padding: 70px 20px;
+}
+
+.section-title {
+    font-size: 32px;
+    color: #b65378;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 30px 22px;
+    border-radius: 22px;
+    box-shadow: 0 5px 25px #d99bb522;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card .emoji {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #b65378;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.card p {
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.surprise {
+    background: #fff0f4;
+}
+
+#compliment {
+    font-size: 21px;
+    line-height: 1.8;
+    max-width: 600px;
+    min-height: 100px;
+    margin: 30px auto;
+    color: #a64d70;
+    padding: 15px;
+}
+
+.letter {
+    max-width: 650px;
+    margin: auto;
+    background: #fffdf8;
+    padding: 35px 28px;
+    border-radius: 8px;
+    box-shadow: 0 8px 30px #d99bb522;
+    line-height: 2;
+    font-size: 17px;
+    text-align: left;
+    border: 1px solid #f3dce3;
+}
+
+.letter h2 {
+    text-align: center;
+    color: #b65378;
+    margin-bottom: 25px;
+}
+
+.letter p {
+    margin-bottom: 18px;
+}
+
+.promise {
+    background: linear-gradient(135deg, #ffe4ed, #fff5f7);
+}
+
+.promise-box {
+    max-width: 650px;
+    margin: auto;
+    font-size: 19px;
+    line-height: 2;
+}
+
+footer {
+    padding: 35px 20px;
+    background: #fff0f4;
+    color: #b77b91;
+    font-size: 14px;
 }
 
 .hidden {
     display: none;
-    margin-top: 20px;
-    line-height: 1.8;
 }
 
-footer {
-    padding: 30px;
-    font-size: 14px;
+#secret {
+    max-width: 600px;
+    margin: 25px auto 0;
+    line-height: 1.9;
+    font-size: 18px;
+    color: #a64d70;
 }
 
 .floating {
     position: fixed;
-    bottom: -20px;
-    animation: floatUp 6s linear infinite;
+    bottom: -30px;
+    font-size: 20px;
+    animation: floatUp 6s linear forwards;
     pointer-events: none;
+    z-index: 10;
 }
 
 @keyframes floatUp {
     to {
-        transform: translateY(-110vh) rotate(360deg);
+        transform: translateY(-110vh) rotate(30deg);
         opacity: 0;
     }
 }
@@ -103,127 +212,277 @@ footer {
 
 <body>
 
-<div class="container">
+<div class="hero">
 
-<div class="heart">❤️</div>
+    <div class="heart">♡</div>
 
-<h1>A Little Promise For Sadaa</h1>
+    <div class="small">A LITTLE SOMETHING FOR</div>
 
-<p>Made with love, honesty and a heart that wants to do better.</p>
+    <h1>My Sadiiiee</h1>
 
-<div class="card">
-<h2>Dear Sadaa, 🌷</h2>
+    <p class="subtitle">
+        Some people make ordinary days feel a little more beautiful.
+        <br>
+        And then there's you.
+    </p>
 
-<p>
-I know there are moments from the past that still hurt you.
-I know saying sorry cannot erase those memories.
-And I don't expect you to suddenly forget everything.
-</p>
-
-<p>
-But I want you to know something...
-Your feelings matter to me, even when I don't understand them immediately.
-</p>
-</div>
-
-<div class="card">
-<h2>Things I Never Want You To Forget 💗</h2>
-
-<p>
-You are not difficult to love.<br>
-Your feelings are not a burden.<br>
-Your tears are not meaningless.<br>
-Your past pain deserves to be heard.<br>
-And you deserve honesty, respect and peace.
-</p>
-</div>
-
-<div class="card">
-<h2>My Little Promises 🤍</h2>
-
-<p>
-♡ I will choose honesty over hiding things.<br><br>
-♡ I will listen instead of getting defensive.<br><br>
-♡ I will respect your feelings, even during arguments.<br><br>
-♡ I will not expect instant forgiveness.<br><br>
-♡ I will show my change through consistent actions.
-</p>
-</div>
-
-<div class="card">
-<h2>A Little Memory 🌸</h2>
-
-<p>
-Out of all the little things in this world,
-your smile is something I never want to take for granted.
-
-Your love is not something I want to win for seven days.
-I want to become someone who treats it carefully every day.
-</p>
-</div>
-
-<div class="card">
-<h2>Open Your Little Surprise 🎁</h2>
-
-<button onclick="showMessage()">Tap Here, Sadaa ❤️</button>
-
-<div class="hidden" id="surprise">
-<p>
-If I could give you one thing,
-it would be the ability to see yourself through my eyes.
-
-You would understand how special you are,
-how beautiful your heart is,
-and how much you deserve to be loved correctly.
-
-I'm sorry for the times I made you feel otherwise. ❤️
-</p>
-</div>
-</div>
-
-<div class="card">
-<h2>One Last Thing 🥺</h2>
-
-<p>
-I cannot change yesterday.
-I cannot demand your trust.
-I cannot force your heart to heal.
-
-But I can take responsibility for my actions,
-be patient with your healing,
-and keep showing you that my words mean something.
-
-No pressure. No deadlines.
-Just genuine effort.
-</p>
-</div>
-
-<h2>With love, always ❤️</h2>
-<p>— Talha</p>
+    <button onclick="startSurprise()">
+        Open your little world ♡
+    </button>
 
 </div>
+
+<section>
+
+    <h2 class="section-title">
+        Things that make you YOU 🌷
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">⚽</div>
+            <h3>My Football Girl</h3>
+            <p>
+                Watching you chase your dreams on the field
+                is one of the prettiest things about you.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">📚</div>
+            <h3>My Smart Girl</h3>
+            <p>
+                Your dedication, your studies,
+                and the way you keep learning
+                make me admire you so much.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🍽️</div>
+            <h3>Dosa & Pav Bhaji Queen</h3>
+            <p>
+                If happiness had a food menu,
+                I know exactly what your order would be.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🫶</div>
+            <h3>My English Teacher</h3>
+            <p>
+                You teach me more than English.
+                You make me want to become a better person.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="surprise">
+
+    <h2 class="section-title">
+        A little surprise for you 🎀
+    </h2>
+
+    <p>
+        Tap the button whenever you need a tiny smile.
+    </p>
+
+    <div id="compliment">
+        Your smile deserves its own little celebration.
+    </div>
+
+    <button onclick="newCompliment()">
+        Make me smile ♡
+    </button>
+
+</section>
+
+<section>
+
+    <h2 class="section-title">
+        A tiny letter for you 💌
+    </h2>
+
+    <div class="letter">
+
+        <h2>Dear Sadaa,</h2>
+
+        <p>
+            I don't think you realise how lovely you are.
+            Not just because of your smile or your cute little
+            expressions, but because of the person you are.
+        </p>
+
+        <p>
+            I love how passionate you are about football,
+            how seriously you take your studies,
+            and how you can be the cutest person
+            and the angriest person in the same five minutes.
+        </p>
+
+        <p>
+            I hope you always keep chasing the things
+            that make your heart happy.
+            I hope you never stop believing in yourself.
+            And I hope you always remember that
+            you deserve kindness, happiness and beautiful things.
+        </p>
+
+        <p>
+            Thank you for being my favourite little person
+            to annoy, admire and smile about.
+        </p>
+
+        <p>
+            You are not just someone I love.
+            You are someone I genuinely admire.
+        </p>
+
+        <p style="text-align:right; color:#b65378;">
+            With all my love,<br>
+            Your Talha ♡
+        </p>
+
+    </div>
+
+</section>
+
+<section class="promise">
+
+    <h2 class="section-title">
+        One little promise 🤍
+    </h2>
+
+    <div class="promise-box">
+
+        I want to keep making the little things matter.
+
+        <br><br>
+
+        More listening.<br>
+        More understanding.<br>
+        More laughter.<br>
+        More memories worth keeping.
+
+        <br><br>
+
+        Not just beautiful words on a screen,
+        but beautiful moments in real life.
+
+        <br><br>
+
+        <button onclick="showSecret()">
+            One last thing...
+        </button>
+
+        <div id="secret" class="hidden">
+
+            If I could give you one thing,
+            it would be the ability to see yourself
+            through my eyes for just a moment.
+
+            <br><br>
+
+            Maybe then you'd understand
+            why your smile is my favourite little thing
+            in this whole world.
+
+            <br><br>
+
+            Always my sadiiiee ♡
+
+        </div>
+
+    </div>
+
+</section>
 
 <footer>
-A little website, a sincere heart, and a promise to do better. 🌷
+    Made with love, a little creativity,
+    and lots of thoughts about you ♡
+    <br><br>
+    Talha × Sadaa
 </footer>
 
 <script>
-function showMessage() {
-    document.getElementById("surprise").style.display = "block";
+
+const compliments = [
+    "You are prettier than you think, Sadaa. ♡",
+    "Your smile could make a boring day feel special.",
+    "You are cute, smart, talented and a little dramatic. Perfect combination!",
+    "The football field is lucky to have you. ⚽",
+    "You deserve to be celebrated, even on ordinary days.",
+    "Your dreams look beautiful on you. Keep chasing them.",
+    "You are my favourite notification and my favourite distraction.",
+    "Even your angry little face is secretly adorable.",
+    "I hope today gives you a hundred reasons to smile.",
+    "Never forget how special you are, my sadiiiee. 🌷"
+];
+
+let lastIndex = -1;
+
+function newCompliment() {
+
+    let index;
+
+    do {
+        index = Math.floor(Math.random() * compliments.length);
+    } while (index === lastIndex);
+
+    lastIndex = index;
+
+    document.getElementById("compliment").innerText =
+        compliments[index];
+
+    createHearts();
 }
 
-function createHeart() {
-    const heart = document.createElement("div");
-    heart.className = "floating";
-    heart.innerHTML = "❤️";
-    heart.style.left = Math.random() * 100 + "vw";
-    heart.style.fontSize = (15 + Math.random()*20) + "px";
-    document.body.appendChild(heart);
+function showSecret() {
 
-    setTimeout(() => heart.remove(), 6000);
+    document.getElementById("secret").classList.toggle("hidden");
+
+    createHearts();
 }
 
-setInterval(createHeart, 700);
+function startSurprise() {
+
+    document.querySelector(".surprise").scrollIntoView({
+        behavior: "smooth"
+    });
+
+    newCompliment();
+}
+
+function createHearts() {
+
+    const symbols = ["♡", "💗", "🌷", "✨"];
+
+    for (let i = 0; i < 12; i++) {
+
+        const heart = document.createElement("div");
+
+        heart.className = "floating";
+
+        heart.innerText =
+            symbols[Math.floor(Math.random() * symbols.length)];
+
+        heart.style.left = Math.random() * 100 + "vw";
+
+        heart.style.animationDuration =
+            (4 + Math.random() * 3) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 7000);
+    }
+}
+
 </script>
 
 </body>
